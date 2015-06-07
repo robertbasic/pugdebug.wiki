@@ -1,5 +1,11 @@
 Notes for developers/maintainers of pugdebug.
 
+# Sending pull requests
+
+Before sending a pull request, please run `flake8` on the project.
+
+Updating the **Unreleased** part of the change log file would be nice.
+
 # Syncing gh-pages
 
 ```
