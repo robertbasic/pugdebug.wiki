@@ -1,0 +1,1 @@
+This page should describe installing the requirements and setting up the environment to run pugdebug from the source code.
