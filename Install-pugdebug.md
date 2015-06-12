@@ -1,5 +1,110 @@
 This page should describe installing the requirements and setting up the environment to run pugdebug from the source code.
 
+# Installing development version on Ubuntu
+
+The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Windows system.
+
+## Install git
+
+If you don't have it already, install git
+
+```
+sudo apt-get install git
+```
+
+## Install development dependencies
+
+```
+sudo apt-get install build-essential libgl1-mesa-dev python-virtualenv
+```
+
+# Install Qt5
+
+Download the Qt5 installer from http://www.qt.io/download-open-source/
+
+Make the downloaded `.run` file executable and run it.
+
+The installer will ask you to create an account on Qt's website, you can skip that.
+
+Choose path where you want to install Qt.
+
+At the step where choosing what components to install, pick Qt5.4, source components, essentials. Feel free to uncheck the preselected android stuff and the QtExtras.
+
+After some time Qt5.4 should be installed at the path you specified.
+
+## Clone pugdebug
+
+Clone pugdebug using git:
+
+```
+git clone https://github.com/robertbasic/pugdebug.git
+```
+
+## Create a virtual environment
+
+Go to the directory where you cloned pugdebug and create a virtual environment:
+
+```
+virtualenv --python=python3.4 env
+```
+
+## Activate the virtual environment
+
+```
+source env/bin/activate
+```
+
+## Install SIP
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.16.5/sip-4.16.5.tar.gz  
+tar xzf sip-4.16.5.tar.gz  
+cd sip-4.16.5  
+python configure.py  
+make  
+sudo make install  
+cd ..  
+rm -r sip-4.16.5*
+```
+
+## Instal PyQt5.4
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.4/PyQt-gpl-5.4.tar.gz  
+tar xzf PyQt-gpl-5.4.tar.gz  
+cd PyQt-gpl-5.4  
+python configure.py --qmake="/path/to/Qt/5.4/gcc_64/bin/qmake"
+make  
+make install  
+cd ..  
+rm -r PyQt-gpl-54*
+```
+
+## Install pugdebug requirements
+
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+pip install -r requirements.txt
+```
+
+## Start pugdebug
+
+After all this, you should be able to start the development version of pugdebug.
+
+Navigate to the directory where pugdebug is cloned and run:
+
+```
+python app.py
+```
+
+pugdebug should start.
+
 # Installing development version on Windows
 
 The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Windows system.
