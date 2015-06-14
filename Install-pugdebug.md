@@ -1,8 +1,102 @@
 This page should describe installing the requirements and setting up the environment to run pugdebug from the source code.
 
+* [Installing development version on Fedora](#installing-development-version-on-fedora)
 * [Installing development version on Ubuntu](#installing-development-version-on-ubuntu)
 * [Installing development version on Windows](#installing-development-version-on-windows)
 * [Installing development version on OSX](#installing-development-version-on-osx)
+
+# Installing development version on Fedora
+
+    NOTE: This is for Fedora 21. I'm not sure yet how much it differs for Fedora 22, as F22 has a new package manager, DNF. I believe using `dnf` instead of `yum` in the commands bellow should be the only difference.
+
+The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Fedora system.
+
+## Install git
+
+If you don't have it already, install git
+
+```
+sudo yum install git
+```
+
+## Install development dependencies
+
+```
+sudo yum install gcc gcc-c++ python3-devel qt5-base qt5-base-devel
+```
+
+## Clone pugdebug
+
+Clone pugdebug using git:
+
+```
+git clone https://github.com/robertbasic/pugdebug.git
+```
+
+## Create a virtual environment
+
+Go to the directory where you cloned pugdebug and create a virtual environment:
+
+```
+virtualenv --python=python3.4 env
+```
+
+## Activate the virtual environment
+
+```
+source env/bin/activate
+```
+
+## Install SIP
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.16.5/sip-4.16.5.tar.gz  
+tar xzf sip-4.16.5.tar.gz  
+cd sip-4.16.5  
+python configure.py  
+make  
+sudo make install  
+cd ..  
+rm -r sip-4.16.5*
+```
+
+## Instal PyQt5.4
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+wget http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.4/PyQt-gpl-5.4.tar.gz  
+tar xzf PyQt-gpl-5.4.tar.gz  
+cd PyQt-gpl-5.4  
+python configure.py --qmake="/usr/bin/qmake-qt5"
+make  
+make install  
+cd ..  
+rm -r PyQt-gpl-54*
+```
+
+## Install pugdebug requirements
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+pip install -r requirements.txt
+```
+
+## Start pugdebug
+
+After all this, you should be able to start the development version of pugdebug.
+
+Navigate to the directory where pugdebug is cloned and run:
+
+```
+python app.py
+```
+
+pugdebug should start.
+
 
 # Installing development version on Ubuntu
 
@@ -89,7 +183,6 @@ rm -r PyQt-gpl-54*
 ```
 
 ## Install pugdebug requirements
-
 
     NOTE: This step needs to be done with the virtual environment activated
 
