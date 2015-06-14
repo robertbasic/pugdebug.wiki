@@ -6,7 +6,7 @@ This page should describe installing the requirements and setting up the environ
 
 # Installing development version on Ubuntu
 
-The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Windows system.
+The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Ubuntu system.
 
 ## Install git
 
