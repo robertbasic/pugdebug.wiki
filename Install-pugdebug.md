@@ -1,5 +1,9 @@
 This page should describe installing the requirements and setting up the environment to run pugdebug from the source code.
 
+* [Installing development version on Ubuntu](#installing-development-version-on-ubuntu)
+* [Installing development version on Windows](#installing-development-version-on-windows)
+* [Installing development version on OSX](#installing-development-version-on-osx)
+
 # Installing development version on Ubuntu
 
 The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Windows system.
