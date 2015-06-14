@@ -181,3 +181,20 @@ pyinstaller --clean --hidden-import=sip --onefile --windowed --name=pugdebug app
 ```
 
 Under the new `dist` directory there should be a `pugdebug.exe` file.
+
+# Installing development version on OSX
+
+Easiest way to install dependencies on OS X is to use [Homebrew](http://brew.sh/).
+To install the dependencies, execute the following commands from your terminal:
+
+```
+brew install python3
+brew install qt5 pyqt5 sip
+```
+
+Go to directory where you checked out the pugdebug, and execute
+```
+python3 app.py
+```
+
+At the moment, there seems to be an issue with using virtualenv, python3 and pyqt5 on OS X Yosemite.
