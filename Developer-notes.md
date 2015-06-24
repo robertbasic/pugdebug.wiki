@@ -30,3 +30,13 @@ git add index.md
 git commit -m 'Sync master and gh-pages'
 git push origin gh-pages
 ```
+
+# Installing PyInstaller
+
+[PyInstaller](https://github.com/pyinstaller/pyinstaller) is used to build pugdebug binaries. As pugdebug is written in Python 3.4, the [Python3](https://github.com/pyinstaller/pyinstaller/tree/python3) version of PyInstaller is used.
+
+Download the archive for the [Python3](https://github.com/pyinstaller/pyinstaller/tree/python3) branch, and install it according to PyInstaller's documentation for [installing from the archive](http://pythonhosted.org/PyInstaller/#installing-from-the-archive).
+
+# Using PyInstaller
+
+pugdebug includes a `build.sh` file for building binaries with PyInstaller on Linux systems, and a `build.bat` file for building binaries on Windows systems.
