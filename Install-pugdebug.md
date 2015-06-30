@@ -22,7 +22,7 @@ sudo yum install git
 ## Install development dependencies
 
 ```
-sudo yum install gcc gcc-c++ python3-devel qt5-base qt5-base-devel
+sudo yum install gcc gcc-c++ python3-devel qt5-qtbase qt5-qtbase-devel
 ```
 
 ## Clone pugdebug
