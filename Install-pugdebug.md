@@ -21,8 +21,16 @@ sudo yum install git
 
 ## Install development dependencies
 
+Fedora 22:
+
 ```
 sudo yum install gcc gcc-c++ python3-devel qt5-qtbase qt5-qtbase-devel
+```
+
+Fedora 21:
+
+```
+sudo yum install gcc gcc-c++ python3-devel qt5-base qt5-base-devel
 ```
 
 ## Clone pugdebug
