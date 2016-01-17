@@ -297,6 +297,16 @@ brew install python3
 brew install qt5 pyqt5 sip
 ```
 
+An alternate way of installing was [reported](https://github.com/robertbasic/pugdebug/issues/158) for OSX:
+
+```
+brew install python3
+brew install qt5 pyqt5 sip --with-python3
+PYTHONPATH=/usr/local/lib/python3.4/site-packages/
+pip3 install Pygments
+python3 app.py
+```
+
 Go to directory where you checked out the pugdebug, and execute
 ```
 python3 app.py
