@@ -33,9 +33,7 @@ git push origin gh-pages
 
 # Installing PyInstaller
 
-[PyInstaller](https://github.com/pyinstaller/pyinstaller) is used to build pugdebug binaries. As pugdebug is written in Python 3.4, the [Python3](https://github.com/pyinstaller/pyinstaller/tree/python3) version of PyInstaller is used.
-
-Download the archive for the [Python3](https://github.com/pyinstaller/pyinstaller/tree/python3) branch, and install it according to PyInstaller's documentation for [installing from the archive](http://pythonhosted.org/PyInstaller/#installing-from-the-archive).
+[PyInstaller](https://github.com/pyinstaller/pyinstaller) is used to build pugdebug binaries. It is added as a requirement to the `requirements.txt` file.
 
 # Using PyInstaller
 
