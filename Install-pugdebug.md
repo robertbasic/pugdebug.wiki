@@ -1,11 +1,74 @@
 This page should describe installing the requirements and setting up the environment to run pugdebug from the source code.
 
-* [Installing development version on Fedora](#installing-development-version-on-fedora)
+* [Installing development version on Fedora - new way](#installing-development-version-on-fedora-new-way)
+* [Installing development version on Fedora - old way](#installing-development-version-on-fedora-old-way)
 * [Installing development version on Ubuntu](#installing-development-version-on-ubuntu)
 * [Installing development version on Windows](#installing-development-version-on-windows)
 * [Installing development version on OSX](#installing-development-version-on-osx)
 
-# Installing development version on Fedora
+# Installing development version on Fedora new way
+
+    NOTE: This is for Fedora 25. I haven't been working much on pugdebug in 2016, so I have no idea what's the
+    process for F23 or F24. But those are dated versions anyway.
+
+    NOTE 2: Fedora 25 comes with Python 3.5 out of the box, so I'm switching to that from Python 3.4.
+    That shouldn't cause too much troubles (famous last words).
+
+The following sub-sections describes how to install all the requirements that are needed to run the development version of pugdebug on a Fedora system.
+
+## Install git
+
+If you don't have it already, install git
+
+```
+sudo dnf install git
+```
+
+## Install development dependencies
+
+```
+sudo dnf install gcc gcc-c++ python3-devel qt5-qtbase qt5-qtbase-devel
+```
+
+## Clone pugdebug
+
+Clone pugdebug using git:
+
+```
+git clone https://github.com/robertbasic/pugdebug.git
+```
+
+## Create a virtual environment
+
+Go to the directory where you cloned pugdebug and create a virtual environment:
+
+```
+virtualenv --python=python3.5 env
+```
+
+## Install pugdebug requirements
+
+    NOTE: This step needs to be done with the virtual environment activated
+
+```
+pip install -r requirements.txt
+```
+
+This should install `sip` and `PyQt5` as well. 
+
+## Start pugdebug
+
+After all this, you should be able to start the development version of pugdebug.
+
+Navigate to the directory where pugdebug is cloned and run:
+
+```
+python app.py
+```
+
+pugdebug should start.
+
+# Installing development version on Fedora old way
 
     NOTE: This is for Fedora 21. I'm not sure yet how much it differs for Fedora 22, as F22 has a new package manager, DNF. I believe using `dnf` instead of `yum` in the commands bellow should be the only difference.
 
