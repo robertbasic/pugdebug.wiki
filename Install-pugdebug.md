@@ -186,6 +186,10 @@ sudo apt-get install git
 ```
 sudo apt-get install build-essential libgl1-mesa-dev python-virtualenv
 ```
+Maybe you have to install the regular virtualenv and/or python3-dev too:
+```
+sudo apt-get install virtualenv python3-dev
+```
 
 # Install Qt5
 
